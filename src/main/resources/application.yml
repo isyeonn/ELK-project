@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: ELK-project
+server:
+  port: 1888
