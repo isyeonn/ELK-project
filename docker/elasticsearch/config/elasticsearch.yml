@@ -1,0 +1,15 @@
+cluster.name: "elk-cluster"
+network.host: 0.0.0.0
+
+# 단일 노드 설정
+discovery.type: single-node
+
+# 보안 설정 (개발용 비활성화)
+xpack.security.enabled: false
+
+# 메모리 설정
+bootstrap.memory_lock: true
+
+# CORS 설정 (Kibana 연결용)
+http.cors.enabled: true
+http.cors.allow-origin: "*"

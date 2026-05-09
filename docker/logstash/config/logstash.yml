@@ -1,0 +1,15 @@
+http.host: "0.0.0.0"
+
+# Elasticsearch 연결
+xpack.monitoring.elasticsearch.hosts: ["http://elasticsearch:9200"]
+
+# 파이프라인 설정
+path.config: /usr/share/logstash/pipeline
+
+# 로깅
+log.level: info
+
+# 성능 설정
+pipeline.workers: 2
+pipeline.batch.size: 125
+pipeline.batch.delay: 50
